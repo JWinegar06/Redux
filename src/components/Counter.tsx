@@ -17,7 +17,7 @@ const Counter = () => {
       <br/>
       <div>
         <button onClick={() => dispatch(incrementAsync(-10))}>
-          Decrement +10
+          Decrement -10
         </button>
         <button onClick={() => dispatch(incrementAsync(10))}>
           Increment +10
